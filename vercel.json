@@ -1,5 +1,17 @@
 {
-  "rewrites":[
-    { "source": "/", "destination": "/static/index.html" }
+  "rewrites": [
+    { "source": "/home", "destination": "/index.html" },
+    { "source": "/shop", "destination": "/shop.html" },
+    { "source": "/cart", "destination": "/cart.html" },
+    { "source": "/checkout", "destination": "/checkout.html" },
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/contact", "destination": "/contact.html" },
+    { "source": "/faq", "destination": "/faq.html" },
+    { "source": "/login", "destination": "/login.html" },
+    { "source": "/account", "destination": "/account.html" },
+    { "source": "/admin", "destination": "/admin.html" },
+    { "source": "/wishlist", "destination": "/wishlist.html" },
+    { "source": "/shipping-returns", "destination": "/shipping-returns.html" },
+    { "source": "/product/(.*)", "destination": "/product.html" }
   ]
 }
