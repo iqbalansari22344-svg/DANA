@@ -1,17 +1,24 @@
+
 {
   "rewrites": [
-    { "source": "/home", "destination": "/index.html" },
-    { "source": "/shop", "destination": "/shop.html" },
-    { "source": "/cart", "destination": "/cart.html" },
-    { "source": "/checkout", "destination": "/checkout.html" },
-    { "source": "/about", "destination": "/about.html" },
-    { "source": "/contact", "destination": "/contact.html" },
-    { "source": "/faq", "destination": "/faq.html" },
-    { "source": "/login", "destination": "/login.html" },
-    { "source": "/account", "destination": "/account.html" },
-    { "source": "/admin", "destination": "/admin.html" },
-    { "source": "/wishlist", "destination": "/wishlist.html" },
-    { "source": "/shipping-returns", "destination": "/shipping-returns.html" },
-    { "source": "/product/(.*)", "destination": "/product.html" }
+    { "source": "/", "destination": "/static/index.html" },
+    { "source": "/home", "destination": "/static/index.html" },
+    { "source": "/shop", "destination": "/static/shop.html" },
+    { "source": "/cart", "destination": "/static/cart.html" },
+    { "source": "/checkout", "destination": "/static/checkout.html" },
+    { "source": "/about", "destination": "/static/about.html" },
+    { "source": "/contact", "destination": "/static/contact.html" },
+    { "source": "/faq", "destination": "/static/faq.html" },
+    { "source": "/login", "destination": "/static/login.html" },
+    { "source": "/account", "destination": "/static/account.html" },
+    { "source": "/admin", "destination": "/static/admin.html" },
+    { "source": "/wishlist", "destination": "/static/wishlist.html" },
+    { "source": "/shipping-returns", "destination": "/static/shipping-returns.html" },
+    { "source": "/product/:id", "destination": "/static/product.html" },
+    { "source": "/js/:path*", "destination": "/static/js/:path*" },
+    { "source": "/images/:path*", "destination": "/static/images/:path*" },
+    { "source": "/categories/:path*", "destination": "/static/categories/:path*" },
+    { "source": "/products/:path*", "destination": "/static/products/:path*" },
+    { "source": "/:file(.*\\.(css|js|jpg|jpeg|png|webp|svg|ico|json))", "destination": "/static/:file" }
   ]
 }
